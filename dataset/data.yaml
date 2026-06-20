@@ -1,0 +1,15 @@
+path: ../dataset  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+
+# Classes for PCB component detection
+names:
+  0: Ceramic
+  1: Electrolitic
+  2: IC
+  3: LED
+  4: Resistor
+  5: Transistor
+
+# Number of classes
+nc: 6

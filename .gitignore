@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+.claude/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Cloudflare / deploy secrets (never commit)
+.wrangler/
+*wrangler-account.json
+# Local web app + uploads (intentionally excluded)
+demo-site/
+static/uploads/
+templates/
+# Build / training scratch
+*.bat
+focus_debug.png
