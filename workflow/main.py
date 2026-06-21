@@ -23,7 +23,7 @@ from workflow.printer_control import PrinterController
 from workflow.prober import Component, ComponentProber, print_component_table, components_to_xyz
 
 # ================== CONFIG ==================
-MOONRAKER_WS_URL = "ws://10.0.0.132/websocket"
+MOONRAKER_WS_URL = "ws://PRINTER_IP/websocket"
 ARDUINO_PORT = "/dev/cu.usbserial-BG02C0DD"
 BAUD_RATE = 115200
 

@@ -5,6 +5,7 @@ Test the trained YOLOv11 model with camera detection
 
 import cv2
 import os
+import sys
 
 def test_camera_with_model():
     print("🎥 Testing trained YOLOv11 model with camera...")
@@ -89,7 +90,7 @@ def test_camera_with_model():
         try:
             import subprocess
             subprocess.run([
-                "C:\\Users\\vrira\\AppData\\Local\\Programs\\Python\\Python313\\python.exe", 
+                sys.executable, 
                 "-m", "pip", "install", "ultralytics>=8.0.0"
             ], check=True)
             print("✅ Ultralytics installed! Please run the script again.")
