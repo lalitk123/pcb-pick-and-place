@@ -3,8 +3,7 @@
 Core code for an automated PCB component detection and pick-and-place system.
 
 ## Contents
-- **ML detection** — `camera_detection.py`, training notebooks, and the trained
-  model (`hf-space/best-4.pt`) with an inference server (`hf-space/`).
+- **ML detection** — `camera_detection.py` and training notebooks.
 - **Camera calibration** — `camera_calibration.npz`, `coordinate_transform.npz`,
   and `calibration_images/`.
 - **Printer / gantry control** — `workflow/` (printer + Arduino control, prober)
