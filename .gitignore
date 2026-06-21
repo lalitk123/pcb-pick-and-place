@@ -16,3 +16,6 @@ templates/
 # Build / training scratch
 *.bat
 focus_debug.png
+
+# generated pick-and-place output
+component_pickup_*.gcode
